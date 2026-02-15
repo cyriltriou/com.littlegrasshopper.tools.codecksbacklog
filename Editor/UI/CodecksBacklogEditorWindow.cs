@@ -83,7 +83,7 @@ namespace CodecksBacklog.Editor.UI
         private const int MinAutoPushMaxCreate = 1;
         private const int MaxAutoPushMaxCreate = 5000;
 
-        [MenuItem("Tools/Roguelite Survivor/Codecks Backlog/Codecks Backlog System")]
+        [MenuItem("Tools/LittleGrasshopper/Codecks Backlog/Codecks Backlog System")]
         public static void OpenWindow()
         {
             var window = GetWindow<CodecksBacklogEditorWindow>();

@@ -15,13 +15,13 @@ namespace CodecksBacklog.Tests
         public void FindFirstAccountObject_ResolvesRootAccountAndInjectsId()
         {
             var root = ParseJson(
-                "{\"account\":{\"acc-1\":{\"name\":\"Roguelite\",\"decks\":[\"deck-1\"],\"cards\":[\"card-1\"]}},\"deck\":{\"deck-1\":{\"title\":\"Main\"}},\"card\":{\"card-1\":{\"title\":\"Task\",\"status\":\"started\",\"content\":\"<!-- codecks-backlog-key:phase-1 -->\"}},\"_root\":{\"account\":\"acc-1\"}}");
+                "{\"account\":{\"acc-1\":{\"name\":\"LittleGrasshopper\",\"decks\":[\"deck-1\"],\"cards\":[\"card-1\"]}},\"deck\":{\"deck-1\":{\"title\":\"Main\"}},\"card\":{\"card-1\":{\"title\":\"Task\",\"status\":\"started\",\"content\":\"<!-- codecks-backlog-key:phase-1 -->\"}},\"_root\":{\"account\":\"acc-1\"}}");
 
             var account = InvokeClientPrivateStatic("FindFirstAccountObject", root);
 
             Assert.That(account, Is.Not.Null);
             Assert.That(ReadJsonProperty(account, "id"), Is.EqualTo("acc-1"));
-            Assert.That(ReadJsonProperty(account, "name"), Is.EqualTo("Roguelite"));
+            Assert.That(ReadJsonProperty(account, "name"), Is.EqualTo("LittleGrasshopper"));
         }
 
         [Test]

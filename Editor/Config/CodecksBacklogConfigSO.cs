@@ -4,7 +4,7 @@ namespace CodecksBacklog.Editor.Config
 {
     [CreateAssetMenu(
         fileName = "CodecksBacklogConfig",
-        menuName = "Roguelite Survivor/Tools/Codecks Backlog Config",
+        menuName = "LittleGrasshopper/Tools/Codecks Backlog Config",
         order = 1000)]
     public sealed class CodecksBacklogConfigSO : ScriptableObject
     {

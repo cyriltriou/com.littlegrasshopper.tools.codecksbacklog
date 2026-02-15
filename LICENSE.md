@@ -2,4 +2,5 @@
 
 Proprietary - Internal Use Only
 
-Copyright (c) RogueliteSurvivor Team.
+Copyright (c) Noovisphere Studio.
+
