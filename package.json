@@ -1,0 +1,20 @@
+{
+  "name": "com.littlegrasshopper.tools.codecksbacklog",
+  "version": "0.1.0-preview.1",
+  "displayName": "Roguelite Codecks Backlog Tool",
+  "description": "Embedded UPM skeleton for the Codecks backlog editor tooling.",
+  "unity": "6000.3",
+  "keywords": [
+    "roguelite",
+    "backlog",
+    "codecks",
+    "editor",
+    "tooling"
+  ],
+  "author": {
+    "name": "RogueliteSurvivor Team"
+  },
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.2"
+  }
+}

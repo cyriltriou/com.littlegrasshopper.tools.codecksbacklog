@@ -1,0 +1,21 @@
+{
+    "name": "CodecksBacklog.Tests.EditMode",
+    "rootNamespace": "CodecksBacklog.Tests",
+    "references": [
+        "CodecksBacklog.Core",
+        "CodecksBacklog.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
+}
